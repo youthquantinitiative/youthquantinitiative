@@ -13,13 +13,13 @@ Stack: Python, NumPy, Pandas, SciPy, Matplotlib, Jupyter
 ### About
 Student-led open curriculum and asynchronous research lab teaching high schoolers probability, stochastic simulation, and quantitative modeling using real financial data.
 
-### Starting Curriculum (`/curriculum`)
+### Starting Curriculum 
 - `01_randomness_and_monte_carlo.ipynb` — Coin flips, Law of Large Numbers, Gambler's Ruin
 - `02_random_walks_and_market_returns.ipynb` — 1D random walks, log-returns, Normal vs. fat tails
 - `03_geometric_brownian_motion.ipynb` — Drift, volatility, simulating multi-path price fan charts
 - `04_monte_carlo_pricing_and_jumps.ipynb` — Option pricing, Merton Jump Diffusion, mean reversion
 
-### Research (`/research`)
+### Research 
 - `templates/` — 2–4 page research note templates (Markdown & LaTeX)
 - `published/` — Completed Term 1, 2027 student research papers & code
 
